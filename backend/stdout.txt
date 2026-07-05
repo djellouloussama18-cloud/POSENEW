@@ -1,0 +1,16 @@
+Database ready
+[Migration] ══════════════════════════════════════
+[Migration] تم تحديث 0 سجل في sales
+[Migration] تم تحديث 0 سجل في products
+[Migration] تم تحديث 0 سجل في categories
+[Migration] تم تحديث 0 سجل في customers
+[Migration] تم تحديث 0 سجل في settings
+[Migration] تم تحديث 0 سجل في notes
+[Migration] ══════════════════════════════════════
+[Setup] حالة الإعداد: مكتمل
+════════════════════════════════════
+[License] الرقم التسلسلي: PN-2T7Q-7WVE-9BC4
+[License] بصمة الجهاز: 370f6799be85e11a
+════════════════════════════════════
+[Backup] تم حذف 1 نسخة قديمة
+[Backup] نسخة احتياطية جديدة: auto-backup-2026-07-03_21-56-58.db
